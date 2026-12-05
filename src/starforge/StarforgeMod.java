@@ -2,6 +2,8 @@ package starforge;
 
 import arc.util.*;
 import mindustry.mod.*;
+import starforge.concord.*;
+import starforge.core.*;
 
 public class StarforgeMod extends Mod{
 
@@ -12,6 +14,7 @@ public class StarforgeMod extends Mod{
     @Override
     public void loadContent(){
         Log.info("Starforge: loading content.");
-        // Faction loaders (Concord, Swarm, Auralis) will be called from here later.
+        StarforgeItems.load();
+        ConcordContent.load();
     }
 }
