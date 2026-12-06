@@ -2,6 +2,7 @@ package starforge.concord;
 
 public class ConcordContent{
     public static void load(){
-        // Concord blocks and units go here.
+        ConcordUnits.load();   // units first, the Garrison needs them
+        ConcordBlocks.load();
     }
 }

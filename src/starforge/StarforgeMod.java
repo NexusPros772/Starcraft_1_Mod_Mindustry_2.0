@@ -15,6 +15,7 @@ public class StarforgeMod extends Mod{
     public void loadContent(){
         Log.info("Starforge: loading content.");
         StarforgeItems.load();
+        StarforgeBlocks.load();
         ConcordContent.load();
     }
 }
